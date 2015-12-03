@@ -179,3 +179,5 @@ Following functions are available to override.
 - `import TableDefinition from 'em-table/utils/table-definition';`
 - `import ColumnDefinition from 'em-table/utils/column-definition';`
 - `import DataProcessor from 'em-table/utils/data-processor';`
+
+And then you can do `export default Ember.TableDefinition.extend({... custom implementation ...});`. Instantiate it and pass-on to em-table like `{{em-table definition=CustomDefinitionInstance ...}}` to see the effect.
