@@ -55,6 +55,8 @@ There are two definition classes and the em-table tag itself that helps to chang
 
  Following properties are available to customize the table. To pass-on these properties, create an instance of TableDefinition with these in your controller and pass it to em-table using the definition property.
 
+ `import TableDefinition from 'em-table/utils/table-definition';`
+
  **Search**
  1. **enableSearch**
   - Defaults to true
@@ -100,6 +102,8 @@ There are two definition classes and the em-table tag itself that helps to chang
 ### ColumnDefinition
 
  Following properties are available to customize each column.
+
+ `import ColumnDefinition from 'em-table/utils/column-definition';`
 
  1. **id**
   - To reference the specific column
@@ -170,11 +174,11 @@ Following functions are available to override.
   - Called when sorting is started.
   - _sortedRows is supposed to be set on completion. (Would be changed soon with a promises based approach)
 
-## Importing classes for instantiation/customization
+## Importing classes for instantiation or customization
 
 - `import TableDefinition from 'em-table/utils/table-definition';`
 - `import ColumnDefinition from 'em-table/utils/column-definition';`
-- `import ColumnDefinition from 'em-table/utils/data-processor';`
+- `import DataProcessor from 'em-table/utils/data-processor';`
 
 ## Help
 
