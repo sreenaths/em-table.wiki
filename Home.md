@@ -28,18 +28,36 @@ There are two definition classes and the em-table tag itself that helps to chang
 
  Following properties are accepted by the main table component via `{{em-table}}` tag.
 
+> Every instance of em-table must have a dedicated definition and dataProcessor.
+
  1. **definition**
   - Instance of TableDefinition class.
   - By default em-table uses an instance of TableDefinition with the default values.
  1. **dataProcessor**
   - All the data processing like sort, search & pagination happens here.
   - By default em-table uses an instance of DatProcessor class with the default values.
+ 1. **definitionClass**
+  - Alternative to #1 definition property
+  - Reference to TableDefinition class or any of its children.
+  - em-table will create the instance when required.
+ 1. **dataProcessorClass**
+  - Alternative to #2 dataProcessor property
+  - Reference to DatProcessor class or any of its children.
+  - em-table will create the instance when required.
  1. **columns**
   - Must be an Ember.Array of column definitions.
   - Its an alias to table definition's columns property.
  1. **rows**
   - An Ember.Array of Ember.Object(s).
   - Its an alias to data processor's rows property.
+ 1. **enableSort**
+  - An alias to table definition's enableSort property.
+ 1. **enableSearch**
+  - Its an alias to table definition's enableSearch property.
+ 1. **enablePagination**
+  - Alias to table definition's enablePagination property.
+ 1. **rowCount**
+  - Alias to table definition's rowCount property.
  1. **headerComponentNames**
   - Array of component names that would be added into the table header.
   - By default it's `['em-table-search-ui', 'em-table-pagination-ui']`.
