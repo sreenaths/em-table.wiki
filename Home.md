@@ -1,4 +1,4 @@
-# Em Table - v0.1.5 beta
+# Em Table - v0.1.6 Beta
 **A highly flexible table addon for Ember 1.13.11 and higher**
 
 ![Demo Preview](https://drive.google.com/uc?id=0B3wY73vfUQ1nVTJOVW5vMnhhR2s)
