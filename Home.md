@@ -28,7 +28,7 @@ There are two definition classes and the em-table tag itself that helps to chang
 
  Following properties are accepted by the main table component via `{{em-table}}` tag.
 
-> Every instance of em-table must have a dedicated definition and dataProcessor.
+> Every instance of em-table must have a dedicated definition and dataProcessor. **Sharing definition and dataProcessor instances with multiple tables might cause unexpected results**. Please take this into consideration while setting the properties.
 
  1. **definition**
   - Instance of TableDefinition class.
