@@ -28,22 +28,26 @@ There are two definition classes and the em-table tag itself that helps to chang
 
  Following properties are accepted by the main table component via `{{em-table}}` tag.
 
-> Every instance of em-table must have a dedicated definition and dataProcessor. **Sharing definition and dataProcessor instances with multiple tables might cause unexpected results**. Please take this into consideration while setting the properties.
+> Every instance of em-table must have a dedicated definition and dataProcessor. **Sharing definition and dataProcessor instances between multiple tables might cause unexpected results**. Please take this into consideration while setting the properties.
 
  1. **definition**
   - Instance of TableDefinition class.
   - By default em-table uses an instance of TableDefinition with the default values.
+  - Instance must be dedicated for current table.
  1. **dataProcessor**
   - All the data processing like sort, search & pagination happens here.
   - By default em-table uses an instance of DatProcessor class with the default values.
+  - Instance must be dedicated for current table.
  1. **definitionClass**
   - Alternative to #1 definition property
   - Reference to TableDefinition class or any of its children.
   - em-table will create the instance when required.
+  - Class can be shared between tables.
  1. **dataProcessorClass**
   - Alternative to #2 dataProcessor property
   - Reference to DatProcessor class or any of its children.
   - em-table will create the instance when required.
+  - Class can be shared between tables.
  1. **columns**
   - Must be an Ember.Array of column definitions.
   - Its an alias to table definition's columns property.
