@@ -182,7 +182,7 @@ Following function is  available.
   - Alias of em-table's rows property.
  1. **totalPages**
   - A computed property that denotes the total number of pages.
-  - Computed based on number of searched rows & roeCount in tableDefinition.
+  - Computed based on number of searched rows & rowCount in tableDefinition.
  1. **processedRows**
   - Rows that are actually displayed on the table.
   - Even this is a computed property and pagination happens here.
