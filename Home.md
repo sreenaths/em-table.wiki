@@ -146,7 +146,7 @@ There are two definition classes and the em-table tag itself that helps to chang
  1. **observePath**
   - If true cell display would be bounded.
   - getCellContent would be called whenever the value change.
- 1. **onSort**
+ 1. **beforeSort**
   - This callback would be called before sorting on this specific column. Return false if you want to abort sorting.
   - When called this = column definition, first argument = column definition.
  1. **getCellContent**
