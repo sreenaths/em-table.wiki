@@ -12,6 +12,7 @@
 1. Promise support in cells
 1. Component as cell
 1. Resizable columns
+1. Create columns from Model
 
 ## Usage
 
@@ -162,12 +163,17 @@ There are two definition classes and the em-table tag itself that helps to chang
   - Javascript's native arithmetic operation > & < would be used over the returned value for sorting.
   - When called this = column definition, first argument = row.
 
-Following function is  available.
+Following static functions are also available.
 
  1. **ColumnDefinition.make**
   - Helps to create column definitions from normal objects.
   - Pass an object, and it would return a ColumnDefinition instance with the values set.
   - Pass an array of objects, and it would return an Ember.Array of ColumnDefinition instances with the values set.
+ 1. **ColumnDefinition.makeFromModel(ModelClass, columnOptions)**
+  - Makes ColumnDefinition array from an Ember-Model Class.
+  - A column will be created for each attribute names in the model.
+  - Values passed in columnOptions will be set on all the definitions.
+  - Check the dummy app for sample
 
 ### DataProcessor
 
