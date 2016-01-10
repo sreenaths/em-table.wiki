@@ -13,6 +13,7 @@
 1. Component as cell
 1. Resizable columns
 1. Create columns from Model
+1. In-build formatting using txt helper from [em-helpers](https://www.npmjs.com/package/em-helpers)
 
 ## Usage
 
