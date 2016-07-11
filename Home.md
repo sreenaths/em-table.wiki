@@ -122,7 +122,7 @@ There are two definition classes and the em-table tag itself that helps to chang
  1. **columns**
   - An Ember.Array of column definitions.
   - Alias of em-table's columns property.
-1. **recordType**
+ 1. **recordType**
   - A string that denotes the type of record displayed. Used while showing messages.
 
 ### ColumnDefinition
